@@ -1,0 +1,10 @@
+{
+  "competition": "u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589",
+  "title": "Memory Leak: Rescheduled 1:1",
+  "entry_txt": "When my boss moved our 1:1, my AI, still keeping my breakup in memory, drafted \"Hi Greg, I deserve consistency.\"",
+  "chars": 112,
+  "bytes": 112,
+  "deterministic_sha256": "d4b2b1f41f281cf7fa1398ee428f5ea8906c585afd665cc031acab62d18fdeff",
+  "entrypoint": "main.ts",
+  "runtime": "node22"
+}
